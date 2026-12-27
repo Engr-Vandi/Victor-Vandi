@@ -31,10 +31,9 @@
     'UI/UX design', 'Prototyping', 'REST APIs', 'Figma', 'Git / GitHub', 'Adobe Photoshop'
   ];
 
+  // Completed projects shown in the homepage scrolling strip.
   const MARQUEE = [
-    'Portfolio sites', 'Landing pages', 'Business websites', 'Mobile apps',
-    'Web apps', 'Dashboards', 'App UI/UX', 'Prototypes', 'Progressive web apps',
-    'Speed & SEO fixes'
+    'DoYouNotice.org', 'NXLUXY'
   ];
 
   // Portfolio entries. While this array is EMPTY the Work page is hidden from
