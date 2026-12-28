@@ -706,23 +706,6 @@ main { padding-top: 68px; }
   padding: 3px 8px;
 }
 
-/* Platform panel — Fiverr / Upwork */
-.platform-panel {
-  display: grid;
-  gap: 18px;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-}
-.platform-card {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 26px;
-  border: 1px dashed var(--line-strong);
-  border-radius: var(--r-lg);
-  background: var(--surface);
-}
-.platform-card .card-title { margin: 0; }
-
 .notice {
   display: flex;
   gap: 14px;

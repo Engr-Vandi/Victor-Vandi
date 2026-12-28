@@ -9,13 +9,6 @@
      CONFIG — edit these values, nothing else needs touching.
      ------------------------------------------------------------------------ */
 
-  // Freelance profiles. Leave a URL empty ('') and its card/link is hidden
-  // automatically, so the site never shows a dead button.
-  const PROFILES = {
-    fiverr: '',   // e.g. 'https://www.fiverr.com/your-username'
-    upwork: ''    // e.g. 'https://www.upwork.com/freelancers/~your-id'
-  };
-
   const EMAIL = 'contact@victorvandi.com';
 
   const SOCIALS = [
@@ -128,25 +121,6 @@
       '</article>';
   }
 
-  function platformCard(name, url, text) {
-    if (!url) {
-      return '' +
-        '<div class="platform-card">' +
-          '<div class="work-kind">' + esc(name) + '</div>' +
-          '<h3 class="card-title">Profile link coming soon</h3>' +
-          '<p class="card-text">' + esc(text) + ' In the meantime, email me and I\'ll send samples and references directly.</p>' +
-          '<a class="btn btn--ghost btn--sm" style="align-self:flex-start;" href="mailto:' + EMAIL + '?subject=Portfolio%20samples%20request">Email for samples <span class="arw">→</span></a>' +
-        '</div>';
-    }
-    return '' +
-      '<div class="platform-card">' +
-        '<div class="work-kind">' + esc(name) + '</div>' +
-        '<h3 class="card-title">See my ' + esc(name) + ' profile</h3>' +
-        '<p class="card-text">' + esc(text) + '</p>' +
-        '<a class="btn btn--primary btn--sm" style="align-self:flex-start;" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Open ' + esc(name) + ' <span class="arw">↗</span></a>' +
-      '</div>';
-  }
-
   function ctaBand(heading, text) {
     return '' +
       '<h2 class="h-lg">' + heading + '</h2>' +
@@ -208,13 +182,6 @@
       track.innerHTML = once + once; // duplicated so the -50% loop is seamless
     }
 
-    const panel = $('#platformPanel');
-    if (panel) {
-      panel.innerHTML =
-        platformCard('Fiverr', PROFILES.fiverr, 'Fixed-scope website and app jobs, with public reviews from the clients I have delivered for.') +
-        platformCard('Upwork', PROFILES.upwork, 'Longer contracts and ongoing retainers, with escrow protection and a public work history.');
-    }
-
     if (HAS_WORK) {
       const homeWork = $('#homeWorkGrid');
       if (homeWork) homeWork.innerHTML = projectCard(PROJECTS[0], 'h') + nextProjectCard();
@@ -254,8 +221,6 @@
     if (lines) {
       const rows = [{ k: 'Email', v: EMAIL, href: 'mailto:' + EMAIL + '?subject=Project%20enquiry%20from%20victorvandi.com' }]
         .concat(SOCIALS.map((s) => ({ k: s.label, v: '@victorvandi', href: s.url })));
-      if (PROFILES.fiverr) rows.push({ k: 'Fiverr', v: 'View profile', href: PROFILES.fiverr });
-      if (PROFILES.upwork) rows.push({ k: 'Upwork', v: 'View profile', href: PROFILES.upwork });
       rows.push({ k: 'Based in', v: 'Nigeria · working worldwide', href: null });
 
       lines.innerHTML = rows.map((r) => {
@@ -271,8 +236,6 @@
     if (elsewhere) {
       let html = SOCIALS.map((s) =>
         '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a></li>').join('');
-      if (PROFILES.fiverr) html += '<li><a href="' + esc(PROFILES.fiverr) + '" target="_blank" rel="noopener noreferrer">Fiverr</a></li>';
-      if (PROFILES.upwork) html += '<li><a href="' + esc(PROFILES.upwork) + '" target="_blank" rel="noopener noreferrer">Upwork</a></li>';
       html += '<li><a href="mailto:' + EMAIL + '">Email</a></li>';
       elsewhere.innerHTML = html;
     }
