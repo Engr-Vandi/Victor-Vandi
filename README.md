@@ -44,7 +44,6 @@ Everything you are likely to change sits in the `CONFIG` block at the top of
 
 | Name       | What it does |
 |------------|--------------|
-| `PROFILES` | Fiverr and Upwork profile URLs. **Both are empty.** Paste the real URLs and the profile cards, footer links, and contact rows appear automatically. Left empty, the site falls back to an email CTA instead of showing a dead button. |
 | `EMAIL`    | Contact address used in every mailto link. |
 | `SOCIALS`  | LinkedIn / Instagram links. |
 | `TOOLS`    | Software chips on the Services page. These are deliberately foundational — add the frameworks and platforms you actually ship with, and delete anything you don't use. |
