@@ -25,10 +25,6 @@
   ];
 
   // Completed projects shown in the homepage scrolling strip.
-  const MARQUEE = [
-    'DoYouNotice.org', 'NXLUXY'
-  ];
-
   // Portfolio entries. While this array is EMPTY the Work page is hidden from
   // the nav, /work redirects to /services, and the home "Selected work"
   // section stays hidden — so the site never shows an empty portfolio.
@@ -174,12 +170,6 @@
       heroSecondary.textContent = 'See the work';
       heroSecondary.setAttribute('href', '/work');
       heroSecondary.dataset.route = 'work';
-    }
-
-    const track = $('#marqueeTrack');
-    if (track) {
-      const once = MARQUEE.map((m) => '<span class="marquee-item">' + esc(m) + '</span>').join('');
-      track.innerHTML = once + once; // duplicated so the -50% loop is seamless
     }
 
     if (HAS_WORK) {

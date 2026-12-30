@@ -170,6 +170,48 @@ body::after {
 .section { padding-block: clamp(72px, 11vw, 132px); }
 .section--tight { padding-block: clamp(56px, 8vw, 92px); }
 
+.project-brands {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+.project-brand {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 28px;
+  color: var(--text);
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease);
+}
+.project-brand + .project-brand { border-left: 1px solid var(--line); }
+.project-brand:hover { background: var(--bg-elev); color: var(--accent); }
+.project-brand-name {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3.2vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.project-brand-url {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--dim);
+}
+.project-more {
+  padding-top: 22px;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 34px;
+  line-height: 1;
+  text-align: center;
+}
+
+
 .section-head { max-width: 720px; margin-bottom: clamp(40px, 6vw, 64px); }
 .section-head--center { margin-inline: auto; text-align: center; }
 
@@ -623,7 +665,7 @@ main { padding-top: 68px; }
 .split-card .card-list { margin-bottom: 26px; }
 
 /* --------------------------------------------------------------------------
-   9. Capability chips & marquee
+   9. Capability chips
    -------------------------------------------------------------------------- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
@@ -638,34 +680,6 @@ main { padding-top: 68px; }
   transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
 }
 .chip:hover { color: var(--text); border-color: var(--accent-line); }
-
-.marquee {
-  position: relative;
-  overflow: hidden;
-  padding-block: 20px;
-  border-block: 1px solid var(--line);
-  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-}
-.marquee-track {
-  display: flex;
-  gap: 44px;
-  width: max-content;
-  animation: slide 38s linear infinite;
-}
-.marquee:hover .marquee-track { animation-play-state: paused; }
-.marquee-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 44px;
-  font-family: var(--font-display);
-  font-size: clamp(15px, 1.9vw, 20px);
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  color: var(--dim);
-  white-space: nowrap;
-}
-.marquee-item::after { content: "◆"; font-size: 8px; color: var(--accent); }
-@keyframes slide { to { transform: translateX(-50%); } }
 
 /* --------------------------------------------------------------------------
    10. Work
@@ -1199,6 +1213,9 @@ footer { border-top: 1px solid var(--line); padding-block: 52px 40px; }
 }
 
 @media (max-width: 680px) {
+  .project-brands { grid-template-columns: 1fr; }
+  .project-brand { min-height: 150px; }
+  .project-brand + .project-brand { border-left: 0; border-top: 1px solid var(--line); }
   :root { --gutter: 20px; }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .hero-meta { gap: 20px 32px; }
