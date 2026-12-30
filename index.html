@@ -224,25 +224,35 @@
     </div>
   </section>
 
-  <!-- Selected projects / owned websites -->
-  <section class="section section--tight" id="selectedProjects">
+  <!-- A small showcase of independently built digital projects -->
+  <section class="section section--tight" id="selectedProjects" aria-labelledby="projectsTitle">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Selected projects</span>
-        <h2 class="h-lg">A few things I've built.</h2>
-        <p class="lede">A selection of my own digital projects and platforms.</p>
+        <span class="eyebrow">Digital projects</span>
+        <h2 class="h-lg" id="projectsTitle">A few things I've built.</h2>
       </div>
-      <div class="project-brands reveal">
-        <a class="project-brand" href="https://doyounotice.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit DoYouNotice.org">
-          <span class="project-brand-name">DoYouNotice</span>
-          <span class="project-brand-url">doyounotice.org</span>
-        </a>
-        <a class="project-brand" href="https://victorvandi.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit victorvandi.com">
-          <span class="project-brand-name">VICTOR VANDI</span>
-          <span class="project-brand-url">victorvandi.com</span>
-        </a>
+      <div class="project-marquee reveal" aria-label="A moving showcase of digital projects">
+        <div class="project-marquee-track">
+          <div class="project-brand-group">
+            <a class="project-brand" href="https://doyounotice.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit DoYouNotice.org">
+              <img class="project-brand-logo project-brand-logo--doyounotice" src="/doyounotice-logo.png" alt="DoYouNotice"/>
+            </a>
+            <a class="project-brand" href="https://victorvandi.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit victorvandi.com">
+              <img class="project-brand-logo project-brand-logo--victor" src="/victor-vandi-wordmark.png" alt="Victor Vandi"/>
+            </a>
+            <span class="project-more" aria-label="More projects">+</span>
+          </div>
+          <div class="project-brand-group" aria-hidden="true">
+            <span class="project-brand">
+              <img class="project-brand-logo project-brand-logo--doyounotice" src="/doyounotice-logo.png" alt=""/>
+            </span>
+            <span class="project-brand">
+              <img class="project-brand-logo project-brand-logo--victor" src="/victor-vandi-wordmark.png" alt=""/>
+            </span>
+            <span class="project-more">+</span>
+          </div>
+        </div>
       </div>
-      <div class="project-more" aria-label="More projects">+</div>
     </div>
   </section>
 

@@ -1,17 +1,21 @@
-VICTOR VANDI HOMEPAGE UPDATE
+VICTOR VANDI HOMEPAGE UPDATE — VERSION 2
 
-Replace these three files in the root of your GitHub repository:
+Files to upload to the root of your GitHub repository (main branch):
 - index.html
 - style.css
 - app.js
+- doyounotice-logo.png
+- victor-vandi-wordmark.png
 
-Scope:
-- Hero subtitle and description updated.
-- Moving brand ticker removed.
-- Selected Projects section added for DoYouNotice.org and victorvandi.com, with a plus sign below.
-- Existing What I Do, Why Me, CTA, footer, and other page markup retained.
+The two PNG files are the transparent logo assets extracted from the logo images supplied in the conversation. Keep them in the repository root alongside index.html.
 
-Important:
-- These are complete replacement files, not snippets.
-- The project names are currently text wordmarks because logo image files were not supplied.
-- No repository changes, commits, pushes, or deployments were made by this package.
+Homepage project showcase:
+- Uses the actual DoYouNotice and Victor Vandi wordmarks.
+- Removes the explanatory paragraph and oversized text-only brand names.
+- Keeps a simple two-logo row with a plus sign beneath it.
+- Includes responsive sizing and light/dark theme adjustments.
+
+The previous agreed homepage changes remain in place. What I Do, Why Me, the CTA, footer, and other page content remain in the files.
+
+No GitHub changes or deployment were made by this package.
+\n\nVersion 4 adjustment: the two supplied logos and plus sign now scroll continuously together on one horizontal line. The movement pauses on hover and respects reduced-motion preferences.\n
